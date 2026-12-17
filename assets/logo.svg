@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240">
+  <rect width="240" height="240" rx="52" fill="#071a0f"/>
+  <rect x="6" y="6" width="228" height="228" rx="48" fill="none" stroke="#a3e635" stroke-opacity="0.35" stroke-width="3"/>
+  <!-- map pin -->
+  <path d="M120 196 C120 196 58 132 58 92 a62 62 0 1 1 124 0 C182 132 120 196 120 196 Z"
+        fill="none" stroke="#a3e635" stroke-width="9" stroke-linejoin="round"/>
+  <!-- leaf inside the pin -->
+  <path d="M120 128 C92 128 76 108 76 78 C106 78 132 94 136 122 C124 128 120 128 120 128 Z"
+        fill="#a3e635"/>
+  <path d="M82 122 C98 104 114 92 132 84" fill="none" stroke="#071a0f" stroke-width="6" stroke-linecap="round"/>
+  <!-- habitat dots -->
+  <circle cx="168" cy="150" r="8" fill="#d9f99d"/>
+  <circle cx="66" cy="164" r="6" fill="#34d399"/>
+  <circle cx="182" cy="58" r="6" fill="#fbbf24"/>
+</svg>

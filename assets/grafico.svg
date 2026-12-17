@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="550" viewBox="0 0 960 550">
+<rect width="960" height="550" rx="24" fill="#07130c"/>
+<text x="40" y="52" font-family="sans-serif" font-size="30" font-weight="bold" fill="#ecfccb">Biodiversity Atlas — conservation priority</text>
+<text x="40" y="82" font-family="sans-serif" font-size="16" fill="#a7b8a4">ARA 1032 · illustrative demo data · 2026-12-17</text>
+<text x="40" y="140" font-family="sans-serif" font-size="17" fill="#e7f5e0">Caatinga Dry Scrubland</text>
+<rect x="330" y="118" width="470" height="26" rx="13" fill="#12291a"/>
+<rect x="330" y="118" width="252.4" height="26" rx="13" fill="#fbbf24"/>
+<text x="818" y="140" font-family="sans-serif" font-size="18" font-weight="bold" fill="#fbbf24">53.7 · high</text>
+<text x="40" y="164" font-family="sans-serif" font-size="13" fill="#8fa58c">dry-forest · richness 6 · Shannon 1.15 · threatened 2 · endemic 5</text>
+<text x="40" y="204" font-family="sans-serif" font-size="17" fill="#e7f5e0">Atlantic Forest Ridge</text>
+<rect x="330" y="182" width="470" height="26" rx="13" fill="#12291a"/>
+<rect x="330" y="182" width="208.2" height="26" rx="13" fill="#a3e635"/>
+<text x="818" y="204" font-family="sans-serif" font-size="18" font-weight="bold" fill="#a3e635">44.3 · medium</text>
+<text x="40" y="228" font-family="sans-serif" font-size="13" fill="#8fa58c">atlantic-forest · richness 7 · Shannon 1.40 · threatened 2 · endemic 3</text>
+<text x="40" y="268" font-family="sans-serif" font-size="17" fill="#e7f5e0">Northern Amazon Floodplain</text>
+<rect x="330" y="246" width="470" height="26" rx="13" fill="#12291a"/>
+<rect x="330" y="246" width="195.5" height="26" rx="13" fill="#a3e635"/>
+<text x="818" y="268" font-family="sans-serif" font-size="18" font-weight="bold" fill="#a3e635">41.6 · medium</text>
+<text x="40" y="292" font-family="sans-serif" font-size="13" fill="#8fa58c">rainforest · richness 8 · Shannon 1.40 · threatened 4 · endemic 1</text>
+<text x="40" y="332" font-family="sans-serif" font-size="17" fill="#e7f5e0">Cerrado Plateau Grassland</text>
+<rect x="330" y="310" width="470" height="26" rx="13" fill="#12291a"/>
+<rect x="330" y="310" width="187.5" height="26" rx="13" fill="#a3e635"/>
+<text x="818" y="332" font-family="sans-serif" font-size="18" font-weight="bold" fill="#a3e635">39.9 · medium</text>
+<text x="40" y="356" font-family="sans-serif" font-size="13" fill="#8fa58c">savanna · richness 7 · Shannon 0.94 · threatened 1 · endemic 2</text>
+<text x="40" y="396" font-family="sans-serif" font-size="17" fill="#e7f5e0">Coastal Mangrove Estuary</text>
+<rect x="330" y="374" width="470" height="26" rx="13" fill="#12291a"/>
+<rect x="330" y="374" width="165.4" height="26" rx="13" fill="#a3e635"/>
+<text x="818" y="396" font-family="sans-serif" font-size="18" font-weight="bold" fill="#a3e635">35.2 · medium</text>
+<text x="40" y="420" font-family="sans-serif" font-size="13" fill="#8fa58c">mangrove · richness 7 · Shannon 1.25 · threatened 2 · endemic 0</text>
+<text x="40" y="460" font-family="sans-serif" font-size="17" fill="#e7f5e0">Pantanal Wetland Basin</text>
+<rect x="330" y="438" width="470" height="26" rx="13" fill="#12291a"/>
+<rect x="330" y="438" width="141.9" height="26" rx="13" fill="#a3e635"/>
+<text x="818" y="460" font-family="sans-serif" font-size="18" font-weight="bold" fill="#a3e635">30.2 · medium</text>
+<text x="40" y="484" font-family="sans-serif" font-size="13" fill="#8fa58c">wetland · richness 7 · Shannon 1.35 · threatened 2 · endemic 0</text>
+</svg>
